@@ -1,0 +1,31 @@
+//base loot
+const baseLoot = [100];
+
+const box1 = baseLoot; //copy of same baseloot
+const box2 = [...baseLoot]; //new loot with the same items as baseloot
+
+console.log(baseLoot); //before we modify anything
+
+box1.push('sword');
+box2.push('potion');
+
+console.log(baseLoot, box1, box2);
+
+console.log('---------------------------');
+
+const baseEnemy = {
+    type: 'goblin',
+    hp: 50
+};
+
+const enemyA = baseEnemy;
+const enemyB = {...baseEnemy};
+
+console.log("before any change");
+console.log(baseEnemy);
+//making changes
+enemyA.hp = 10;
+enemyB.type = 'goblin boss';
+
+console.log('---after changes---');
+console.log(baseEnemy, enemyA, enemyB);
